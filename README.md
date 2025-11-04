@@ -68,4 +68,10 @@ Activate it
 
 # macOS / Linux
 source .venv/bin/activate
+
+Install dependencies
+uv sync
+pip install -r requirements.txt
+
+```
 ```
